@@ -1,0 +1,1 @@
+This is the first page of the Mission Planning Automation wiki.  We can use it to document our progress or however we see fit. 
